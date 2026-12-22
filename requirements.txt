@@ -1,0 +1,5 @@
+torch>=2.7        # RTX 50-series needs a CUDA 12.8+ build: pip install torch --index-url https://download.pytorch.org/whl/cu128
+numpy
+transformers>=4.45
+datasets>=3.0
+lm_eval>=0.4.5
