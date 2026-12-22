@@ -1,0 +1,19 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "params": 134515008,
+  "tests": {
+    "reading_new": 0.86,
+    "reading_known": 0.85,
+    "exact_recall": 0.0033333333333333335,
+    "gist_recall": 0.02666666666666667,
+    "logic": 0.0,
+    "logic_hard": 0.0
+  },
+  "bench": {
+    "hellaswag": 0.44,
+    "arc_easy": 0.57,
+    "piqa": 0.698,
+    "winogrande": 0.524,
+    "lambada_openai": 0.422
+  }
+}

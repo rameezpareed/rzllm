@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "params": 494032768,
+  "tests": {
+    "reading_new": 0.9666666666666667,
+    "reading_known": 0.9733333333333334,
+    "exact_recall": 0.0,
+    "gist_recall": 0.0033333333333333335,
+    "logic": 0.0,
+    "logic_hard": 0.0,
+    "exact_para": 0.0,
+    "gist_para": 0.006666666666666667,
+    "rag_multi": 0.75,
+    "chat_gist": 0.0,
+    "chat_leak": 0.013333333333333334
+  },
+  "bench": {
+    "hellaswag": 0.502,
+    "arc_easy": 0.582,
+    "piqa": 0.714,
+    "winogrande": 0.566,
+    "lambada_openai": 0.51
+  }
+}

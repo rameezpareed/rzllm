@@ -1,0 +1,50 @@
+{
+  "A|A": {
+    "y": {
+      "exact_recall": 1.0,
+      "gist_recall": 1.0,
+      "reading_new": 1.0
+    },
+    "s": {
+      "exact_recall": 0.0033333333333333335,
+      "gist_recall": 1.0,
+      "reading_new": 1.0
+    }
+  },
+  "A|B": {
+    "y": {
+      "exact_recall": 0.0,
+      "gist_recall": 0.17,
+      "reading_new": 1.0
+    },
+    "s": {
+      "exact_recall": 0.0033333333333333335,
+      "gist_recall": 0.17333333333333334,
+      "reading_new": 1.0
+    }
+  },
+  "B|A": {
+    "y": {
+      "exact_recall": 0.013333333333333334,
+      "gist_recall": 0.17333333333333334,
+      "reading_new": 1.0
+    },
+    "s": {
+      "exact_recall": 0.0033333333333333335,
+      "gist_recall": 0.17,
+      "reading_new": 1.0
+    }
+  },
+  "B|B": {
+    "y": {
+      "exact_recall": 1.0,
+      "gist_recall": 1.0,
+      "reading_new": 1.0
+    },
+    "s": {
+      "exact_recall": 0.0033333333333333335,
+      "gist_recall": 1.0,
+      "reading_new": 1.0
+    }
+  }
+}

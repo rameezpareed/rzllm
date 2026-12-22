@@ -1,0 +1,75 @@
+{
+  "preset": "base",
+  "ckpt": "work_base/rzllm_base.pt",
+  "sizes": {
+    "params": {
+      "n": 188793856,
+      "s": 226542592,
+      "y": 415286272,
+      "total": 453035008
+    },
+    "mb_bf16": {
+      "n": 377.587712,
+      "s": 453.085184,
+      "y": 830.572544,
+      "gist_int8": 415.336448
+    },
+    "gflops_per_token": {
+      "n": 0.42791936,
+      "s": 0.503416832,
+      "y": 0.880904192
+    }
+  },
+  "modes": {
+    "y": {
+      "reading_new": 1.0,
+      "reading_known": 1.0,
+      "exact_recall": 1.0,
+      "gist_recall": 1.0,
+      "logic": 1.0,
+      "logic_hard": 0.9666666666666667,
+      "exact_para": 1.0,
+      "gist_para": 1.0,
+      "rag_multi": 0.9,
+      "chat_gist": 0.55,
+      "chat_leak": 0.1
+    },
+    "s": {
+      "reading_new": 1.0,
+      "reading_known": 1.0,
+      "exact_recall": 0.05,
+      "gist_recall": 1.0,
+      "logic": 0.9666666666666667,
+      "logic_hard": 1.0,
+      "exact_para": 0.0,
+      "gist_para": 1.0,
+      "rag_multi": 0.85,
+      "chat_gist": 0.95,
+      "chat_leak": 0.0
+    },
+    "n": {
+      "reading_new": 1.0,
+      "reading_known": 1.0,
+      "exact_recall": 0.0,
+      "gist_recall": 0.0,
+      "logic": 1.0,
+      "logic_hard": 1.0,
+      "exact_para": 0.0,
+      "gist_para": 0.0,
+      "rag_multi": 0.85,
+      "chat_gist": 0.0,
+      "chat_leak": 0.0
+    }
+  },
+  "speed_tok_s": {
+    "y": 64177.41036573931,
+    "s": 93278.51604587297,
+    "n": 107125.65088993535
+  },
+  "web_loss": {
+    "y": 2.7641934156417847,
+    "s": 2.92569237947464,
+    "n": 3.072192132472992
+  },
+  "bench": {}
+}

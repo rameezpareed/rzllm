@@ -1,0 +1,27 @@
+{
+  "questions": 1000,
+  "shards": 10,
+  "width": 256,
+  "kind": "mlp",
+  "shard_mb": 37.748736,
+  "build_min": 48.28516059319178,
+  "core_alone": 0.0,
+  "rag": 0.816,
+  "rag_retrieval_hit": 1.0,
+  "prompt_tokens": {
+    "rag": 76.385,
+    "module": 20.816
+  },
+  "router_hit": 1.0,
+  "module": 0.999,
+  "module_oracle": 0.999,
+  "reading_core": 1.0,
+  "reading_with_module": 0.0,
+  "delete": {
+    "shard": 3,
+    "its_questions_before": 1.0,
+    "its_questions_after": 0.0,
+    "other_questions_before": 0.9988839285714286,
+    "other_questions_after": 0.9988839285714286
+  }
+}

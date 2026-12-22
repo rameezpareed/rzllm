@@ -1,0 +1,19 @@
+{
+  "model": "openai-community/gpt2-medium",
+  "params": 354823168,
+  "tests": {
+    "reading_new": 0.89,
+    "reading_known": 0.9266666666666666,
+    "exact_recall": 0.0,
+    "gist_recall": 0.023333333333333334,
+    "logic": 0.0,
+    "logic_hard": 0.0
+  },
+  "bench": {
+    "hellaswag": 0.444,
+    "arc_easy": 0.45,
+    "piqa": 0.68,
+    "winogrande": 0.54,
+    "lambada_openai": 0.418
+  }
+}

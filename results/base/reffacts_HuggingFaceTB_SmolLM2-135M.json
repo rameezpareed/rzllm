@@ -1,0 +1,34 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "params": 134515008,
+  "before": {
+    "reading_new": 0.8766666666666667,
+    "reading_known": 0.8766666666666667,
+    "exact_recall": 0.0033333333333333335,
+    "gist_recall": 0.02,
+    "logic": 0.0,
+    "logic_hard": 0.0
+  },
+  "bench_before": {
+    "hellaswag": 0.442,
+    "arc_easy": 0.57,
+    "piqa": 0.7,
+    "winogrande": 0.52,
+    "lambada_openai": 0.428
+  },
+  "after": {
+    "reading_new": 0.3,
+    "reading_known": 0.5266666666666666,
+    "exact_recall": 0.8666666666666667,
+    "gist_recall": 0.9366666666666666,
+    "logic": 0.0,
+    "logic_hard": 0.0
+  },
+  "bench_after": {
+    "hellaswag": 0.456,
+    "arc_easy": 0.612,
+    "piqa": 0.69,
+    "winogrande": 0.512,
+    "lambada_openai": 0.322
+  }
+}

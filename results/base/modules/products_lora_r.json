@@ -1,0 +1,28 @@
+{
+  "questions": 1000,
+  "shards": 10,
+  "width": 64,
+  "kind": "lora",
+  "replay": 0.25,
+  "shard_mb": 39.3216,
+  "build_min": 152.22189894914627,
+  "core_alone": 0.0,
+  "rag": 0.816,
+  "rag_retrieval_hit": 1.0,
+  "prompt_tokens": {
+    "rag": 76.384,
+    "module": 20.816
+  },
+  "router_hit": 1.0,
+  "module": 0.993,
+  "module_oracle": 0.993,
+  "reading_core": 1.0,
+  "reading_with_module": 1.0,
+  "delete": {
+    "shard": 3,
+    "its_questions_before": 1.0,
+    "its_questions_after": 0.0,
+    "other_questions_before": 0.9921875,
+    "other_questions_after": 0.9921875
+  }
+}

@@ -1,0 +1,7 @@
+work_rzllm/
+*.pt
+*.gguf
+*.safetensors
+*.log
+__pycache__/
+.ipynb_checkpoints/

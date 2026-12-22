@@ -1,0 +1,19 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "params": 162322944,
+  "tests": {
+    "reading_new": 0.07666666666666666,
+    "reading_known": 0.07666666666666666,
+    "exact_recall": 0.0,
+    "gist_recall": 0.0,
+    "logic": 0.0,
+    "logic_hard": 0.0
+  },
+  "bench": {
+    "hellaswag": 0.392,
+    "arc_easy": 0.404,
+    "piqa": 0.61,
+    "winogrande": 0.53,
+    "lambada_openai": 0.126
+  }
+}
