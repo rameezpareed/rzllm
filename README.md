@@ -1,6 +1,6 @@
 # Separating reasoning from knowledge in small language models
 
-Code for the paper **"Towards separating reasoning from knowledge: removable, tiered and swappable memory in small language models"** (Rameez Ahmed Pareed, 2026). arXiv link: *to be added*.
+Code for the paper **"Towards separating reasoning from knowledge: removable, tiered and swappable memory in small language models"** (Rameez Ahmed Pareed, 2026). Preprint: [doi.org/10.5281/zenodo.25540070](https://doi.org/10.5281/zenodo.25540070) · arXiv: *to be added*.
 
 Each transformer layer has an always-on **reasoning core MLP** and removable knowledge MLPs: a **full MLP** for exact facts and a small **gist MLP** for summary facts. Company data can also be added as small swappable **data modules**. One set of weights runs in three modes:
 
@@ -85,7 +85,7 @@ python rzllm.py export --preset base        # core only (mode n) as a standard L
   title  = {Towards separating reasoning from knowledge: removable, tiered and swappable memory in small language models},
   author = {Pareed, Rameez Ahmed},
   year   = {2026},
-  note   = {arXiv preprint, identifier to be added}
+  doi    = {10.5281/zenodo.25540070}
 }
 ```
 
